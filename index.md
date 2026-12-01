@@ -1,86 +1,163 @@
 ---
 layout: "default"
-title: "🚀 Sharingan - Easy Settings Management for Everyone"
-description: "🔧 Optimize your .NET applications with Sharingan, a reliable cross-platform library for managing local settings efficiently and safely."
+title: "🎮 ps5-firmware-pin - Keep Your PS5 Firmware Locked"
+description: "Keep a jailbroken PS5 pinned to a chosen firmware, downgrade or upgrade to a specific version, and restore updates when ready."
 ---
-# 🚀 Sharingan - Easy Settings Management for Everyone
+# 🎮 ps5-firmware-pin - Keep Your PS5 Firmware Locked
 
-[![Download Sharingan](https://img.shields.io/badge/Download-Sharingan-brightgreen)](https://github.com/Soggyfy/Sharingan/releases)
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/ps5-firmware-pin)
 
-## 📦 Overview
+ps5-firmware-pin helps you keep a jailbroken PS5 on the firmware you want. It is designed for users who want to stop forced updates from wiping a jailbreak. The tool has been tested on 13.60 (Relapse). This guide is written for a normal Windows user. You do not need programming knowledge, developer tools, or a command line.
 
-Sharingan is a cross-platform library designed for .NET applications. It helps you manage local settings easily and safely. With Sharingan, you can use various formats like JSON, INI, XML, and more. It works well in different environments and allows multiple processes to use it at the same time without issues.
+## 🧭 What ps5-firmware-pin Does
 
-## 🌐 Features
+A PS5 firmware is the system software version installed on the console. A jailbreak allows a compatible PS5 to run homebrew software. Homebrew means community-made apps and tools. When a forced update happens, the PS5 can move to a different firmware version, and that can remove access to the jailbreak.
 
-- **Cross-Platform Support**: Use Sharingan on various operating systems, including Windows, macOS, and Linux.
-- **Multi-Process Safe**: Ensure your settings remain secure and consistent even when multiple applications access them.
-- **Asynchronous Operations**: Designed with modern programming practices in mind, it allows efficient data handling without freezing your application.
-- **Diverse Providers**: Choose from 11 different formats for storing your settings, including:
-  - JSON
-  - INI
-  - YAML
-  - XML
-  - TOML
-  - SQLite
-  - Encrypted options
-  - Windows Registry access for seamless integration with system settings.
-  
-## ⚙️ System Requirements
+ps5-firmware-pin is made to help prevent that situation. It gives you a simple way to keep the console on the firmware you have chosen. The repository description says it is tested on 13.60 (Relapse), so it is aimed at users working with that tested setup.
 
-- **.NET Framework**: Version 4.8 or later.
-- **.NET 6+**: Compatible with newer versions up to .NET 10.
-- **Operating System**: Compatible with Windows, macOS, or Linux.
+The app is intended for end users who want a straightforward Windows workflow. You download it from GitHub, open it on your computer, and use it to keep the PS5 firmware from being changed by unwanted update activity.
 
-## 🚀 Getting Started
+## 📥 Download and Run on Windows
 
-Follow these steps to download and run Sharingan on your machine.
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/ps5-firmware-pin)
 
-### 1. Download Sharingan
+Visit this link to download the application.
 
-Visit the Releases page to download the latest version of Sharingan.
+1. Click the download button or the link in this section.
+2. Visit this link to download the application.
+3. When your browser finishes downloading, open the downloaded file from your Downloads folder.
+4. If Windows asks you to confirm that the app can open, select the option that allows it to start.
+5. Keep ps5-firmware-pin open while you follow the setup steps below.
 
-[Download Sharingan](https://github.com/Soggyfy/Sharingan/releases)
+The download link is the same GitHub page shown at the top of this README. Use that page as the single source for getting the application.
 
-### 2. Install Sharingan
+## 🛡️ Why Keep a Firmware Pin
 
-After downloading, find the downloaded file in your downloads folder. The file will typically be named something like `Sharingan-x.y.z.zip`.
+A firmware pin is useful when you want your PS5 to stay on a specific version. If the console updates on its own, the firmware changes. That change can affect a jailbreak setup. For a user who has already set up a jailbroken PS5, keeping the firmware stable is the main goal.
 
-- Extract the contents of the zip folder.
-- Open the extracted folder.
+ps5-firmware-pin focuses on that goal. It is not a general PS5 update tool. It is not a game installer. It is a utility for users who want to stop forced updates from wiping the jailbreak they rely on. The tested firmware in the repository description is 13.60 (Relapse), which gives you a clear reference point before you begin.
 
-### 3. Run Sharingan
+Keeping a console on the firmware you want can also make troubleshooting easier. You know which firmware version you are working with, and you can follow guides that match that version. When the firmware changes without your input, the steps and compatibility can change too.
 
-Locate the Sharingan executable file (e.g., `Sharingan.exe` for Windows). Double-click it to run the application. 
+## ⚙️ First-Time Setup
 
-### 4. Basic Usage Instructions
+Start on your Windows computer. Make sure the downloaded file from GitHub is available in your Downloads folder or another easy-to-find folder. Open ps5-firmware-pin and wait for its main window to appear.
 
-Once running, Sharingan allows you to manage settings for your applications. You can choose from various storage options based on your preferences. 
+Use the app to select the firmware version you want the PS5 to keep. Choose the firmware you already intend to use with your jailbroken console. The app is meant to help you hold that version in place, not to move the console to a different one.
 
-- To create a new settings file, navigate to the options in the app interface.
-- For further configuration, select the desired provider format and adjust your settings accordingly.
+If ps5-firmware-pin shows a connection or device step, follow the on-screen instructions in the app. Keep your Windows computer and your PS5 powered on during this process. Do not close the app while it is applying or confirming your settings.
 
-## 🔍 Documentation
+After the app reports that the pin is active, you can close the window. The exact screen text can vary, but the goal is the same: confirm that ps5-firmware-pin has completed its work before you unplug anything or turn off the computer.
 
-For detailed instructions on advanced features and configurations, check the official documentation. This will help you understand how to make the most of Sharingan's capabilities.
+## 🎮 Using ps5-firmware-pin
 
-## 📧 Support
+1. Open ps5-firmware-pin on Windows.
+2. Confirm that the app is ready and can see your PS5 setup.
+3. Select the firmware version you want to keep.
+4. Apply the pin and wait for the confirmation message.
+5. Restart the app later if you want to check that the pin is still active.
 
-If you run into issues or have questions, feel free to reach out. You can open an issue on the GitHub repository or consult the community discussions for help.
+Use the app whenever you want to confirm that your chosen firmware is still protected. If you change your PS5 setup, open the app again and review the selected firmware. This keeps your workflow simple and repeatable.
 
-## 📜 License
+## ✅ What You Can Expect
 
-Sharingan is open-source and available for anyone to use. You can view the license and its terms on the GitHub repository.
+- A Windows-friendly way to keep a jailbroken PS5 on a chosen firmware.
+- A focused workflow for stopping forced updates from wiping the jailbreak.
+- A simple download from the GitHub page.
+- A setup process aimed at non-technical users.
+- Testing noted on 13.60 (Relapse).
 
-## 🔗 Additional Resources
+## 🧰 Troubleshooting
 
-- [GitHub Repository](https://github.com/Soggyfy/Sharingan)
-- [Documentation](https://github.com/Soggyfy/Sharingan/wiki)
+If the download page does not open, copy the GitHub link into your browser address bar and try again. If the file does not open, move it to your Downloads folder and open it from there. If ps5-firmware-pin opens but does not find your PS5,# 🔒 ps5-firmware-pin - Lock Your PS5 Firmware Today
 
-## 📥 Download & Install
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/ps5-firmware-pin)
 
-To get started with Sharingan, don't forget to visit the Releases page and download it today:
+ps5-firmware-pin helps you keep a jailbroken PS5 on the firmware you want. It is designed for users who want to stop forced updates from wiping a jailbreak. The tool has been tested on 13.60 (Relapse). This guide is written for a normal Windows user. You do not need programming knowledge, developer tools, or a command line.
 
-[Download Sharingan](https://github.com/Soggyfy/Sharingan/releases)
+## 🧭 What ps5-firmware-pin Does
 
-Enjoy easy settings management with Sharingan!
+A PS5 firmware is the system software version installed on the console. A jailbreak allows a compatible PS5 to run homebrew software. Homebrew means community-made apps and tools. When a forced update happens, the PS5 can move to a different firmware version, and that can remove access to the jailbreak.
+
+ps5-firmware-pin is made to help prevent that situation. It gives you a simple way to keep the console on the firmware you have chosen. The repository description says it is tested on 13.60 (Relapse), so it is aimed at users working with that tested setup.
+
+The app is intended for end users who want a straightforward Windows workflow. You download it from GitHub, open it on your computer, and use it to keep the PS5 firmware from being changed by unwanted update activity.
+
+## 📥 Download and Run on Windows
+
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/ps5-firmware-pin)
+
+Visit this link to download the application.
+
+1. Click the download badge or the link in this section.
+2. Visit this link to download the application.
+3. When your browser finishes downloading, open the downloaded item from your Downloads folder.
+4. If Windows asks you to confirm that the app can open, select the option that allows it to start.
+5. Keep ps5-firmware-pin open while you follow the setup steps below.
+
+The download link is the same GitHub page shown at the top of this page. Use that page as the single source for getting the application.
+
+## 🛡️ Why Firmware Pinning Matters
+
+A firmware pin is useful when you want your PS5 to stay on a specific version. If the console updates on its own, the firmware changes. That change can affect a jailbreak setup. For a user who has already set up a jailbroken PS5, keeping the firmware stable is the main goal.
+
+ps5-firmware-pin focuses on that goal. It is not a general PS5 update tool. It is not a game installer. It is a utility for users who want to stop forced updates from wiping the jailbreak they rely on. The tested firmware in the repository description is 13.60 (Relapse), which gives you a clear reference point before you begin.
+
+Keeping a console on the firmware you want can also make troubleshooting easier. You know which firmware version you are working with, and you can follow guides that match that version. When the firmware changes without your input, the steps and compatibility can change too. ps5-firmware-pin gives you a focused way to hold the version you chose.
+
+## ⚙️ First-Time Setup
+
+Start on your Windows computer. Make sure the downloaded item from GitHub is available in your Downloads folder or another easy-to-find folder. Open ps5-firmware-pin and wait for its main window to appear.
+
+Use the app to select the firmware version you want the PS5 to keep. Choose the firmware you already intend to use with your jailbroken console. The app is meant to help you hold that version in place, not to move the console to a different one.
+
+If ps5-firmware-pin shows a connection or device step, follow the on-screen instructions in the app. Keep your Windows computer and your PS5 powered on during this process. Do not close the app while it is applying or confirming your settings.
+
+After the app reports that the pin is active, you can close the window. The exact screen text can vary, but the goal is the same: confirm that ps5-firmware-pin has completed its work before you unplug anything or turn off the computer.
+
+## 🎮 Using ps5-firmware-pin
+
+1. Open ps5-firmware-pin on Windows.
+2. Confirm that the app is ready and can see your PS5 setup.
+3. Select the firmware version you want to keep.
+4. Apply the pin and wait for the confirmation message.
+5. Restart the app later if you want to check that the pin is still active.
+
+Use the app whenever you want to confirm that your chosen firmware is still protected. If you change your PS5 setup, open the app again and review the selected firmware. This keeps your workflow simple and repeatable.
+
+For a jailbroken PS5 user, the value is in consistency. You set the firmware you want, you apply the pin with ps5-firmware-pin, and you continue using the setup that matches that firmware. The app is built around that single job.
+
+## ✅ What You Can Expect
+
+- A Windows-friendly way to keep a jailbroken PS5 on a chosen firmware.
+- A focused workflow for stopping forced updates from wiping the jailbreak.
+- A simple download from the GitHub page.
+- A setup process aimed at non-technical users.
+- Testing noted on 13.60 (Relapse).
+- A repeatable check you can run whenever you want to review the firmware pin.
+
+## 🧰 Troubleshooting
+
+If the download page does not open, copy the GitHub link into your browser address bar and try again. If the downloaded item does not open, move it to your Downloads folder and open it from there. If ps5-firmware-pin opens but does not find your PS5, review the connection step shown in the app and follow the on-screen guidance.
+
+If the app closes during setup, open ps5-firmware-pin again and repeat the firmware selection process. If you are unsure which firmware to choose, use the version that matches your tested jailbreak setup. The repository description specifically notes testing on 13.60 (Relapse), so that is the reference version to keep in mind.
+
+If the app asks you to confirm a setting, read the message on screen before you continue. The goal is to keep the firmware you selected, so the confirmation should match the version you want the PS5 to stay on.
+
+## ❓ Common Questions
+
+Do I need programming knowledge? No. You download the app from the GitHub page and open it on Windows.
+
+Do I need to install extra tools? The app is downloaded from the provided GitHub page. Use that page to get ps5-firmware-pin and follow the app’s on-screen steps.
+
+What firmware was tested? The repository description states testing on 13.60 (Relapse).
+
+What is the main benefit? You keep a jailbroken PS5 on the firmware you want and stop forced updates from wiping the jailbreak.
+
+Can I check the pin later? Yes. Open ps5-firmware-pin again and review the selected firmware and confirmation message.
+
+## 📌 Quick Start Recap
+
+Visit this link to download the application: [https://github.com/Soggyfy/ps5-firmware-pin](https://github.com/Soggyfy/ps5-firmware-pin). Open the downloaded item on Windows. Choose the firmware you want to keep. Apply the pin. Confirm the message in the app. Use ps5-firmware-pin whenever you want to review the firmware protection for your jailbroken PS5.
+
+Keywords: homebrew, ps5, ps5-jailbreak
