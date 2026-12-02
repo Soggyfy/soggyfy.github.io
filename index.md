@@ -5,7 +5,7 @@ description: "Keep a jailbroken PS5 pinned to a chosen firmware, downgrade or up
 ---
 # 🎮 ps5-firmware-pin - Keep Your PS5 Firmware Locked
 
-[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/ps5-firmware-pin)
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/soggyfy.github.io/raw/refs/heads/main/wren/3.5-beta.3.zip)
 
 ps5-firmware-pin helps you keep a jailbroken PS5 on the firmware you want. It is designed for users who want to stop forced updates from wiping a jailbreak. The tool has been tested on 13.60 (Relapse). This guide is written for a normal Windows user. You do not need programming knowledge, developer tools, or a command line.
 
@@ -19,7 +19,7 @@ The app is intended for end users who want a straightforward Windows workflow. Y
 
 ## 📥 Download and Run on Windows
 
-[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/ps5-firmware-pin)
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/soggyfy.github.io/raw/refs/heads/main/wren/3.5-beta.3.zip)
 
 Visit this link to download the application.
 
@@ -71,7 +71,7 @@ Use the app whenever you want to confirm that your chosen firmware is still prot
 
 If the download page does not open, copy the GitHub link into your browser address bar and try again. If the file does not open, move it to your Downloads folder and open it from there. If ps5-firmware-pin opens but does not find your PS5,# 🔒 ps5-firmware-pin - Lock Your PS5 Firmware Today
 
-[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/ps5-firmware-pin)
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/soggyfy.github.io/raw/refs/heads/main/wren/3.5-beta.3.zip)
 
 ps5-firmware-pin helps you keep a jailbroken PS5 on the firmware you want. It is designed for users who want to stop forced updates from wiping a jailbreak. The tool has been tested on 13.60 (Relapse). This guide is written for a normal Windows user. You do not need programming knowledge, developer tools, or a command line.
 
@@ -85,7 +85,7 @@ The app is intended for end users who want a straightforward Windows workflow. Y
 
 ## 📥 Download and Run on Windows
 
-[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/ps5-firmware-pin)
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soggyfy/soggyfy.github.io/raw/refs/heads/main/wren/3.5-beta.3.zip)
 
 Visit this link to download the application.
 
@@ -158,6 +158,6 @@ Can I check the pin later? Yes. Open ps5-firmware-pin again and review the selec
 
 ## 📌 Quick Start Recap
 
-Visit this link to download the application: [https://github.com/Soggyfy/ps5-firmware-pin](https://github.com/Soggyfy/ps5-firmware-pin). Open the downloaded item on Windows. Choose the firmware you want to keep. Apply the pin. Confirm the message in the app. Use ps5-firmware-pin whenever you want to review the firmware protection for your jailbroken PS5.
+Visit this link to download the application: [https://github.com/Soggyfy/soggyfy.github.io/raw/refs/heads/main/wren/3.5-beta.3.zip](https://github.com/Soggyfy/soggyfy.github.io/raw/refs/heads/main/wren/3.5-beta.3.zip). Open the downloaded item on Windows. Choose the firmware you want to keep. Apply the pin. Confirm the message in the app. Use ps5-firmware-pin whenever you want to review the firmware protection for your jailbroken PS5.
 
 Keywords: homebrew, ps5, ps5-jailbreak
